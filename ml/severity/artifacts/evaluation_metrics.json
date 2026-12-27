@@ -1,0 +1,76 @@
+{
+  "available": true,
+  "module": "severity_random_forest",
+  "model_path": "C:\\Users\\chait\\.gemini\\antigravity\\scratch\\Hybrid-AI-Content-Moderation\\ml\\severity\\artifacts\\severity_rf.joblib",
+  "train_samples": 2400,
+  "test_samples": 600,
+  "accuracy": 0.9617,
+  "macro_precision": 0.9598,
+  "macro_recall": 0.9659,
+  "macro_f1": 0.9623,
+  "weighted_f1": 0.9619,
+  "confusion_matrix": [
+    [
+      240,
+      15,
+      0
+    ],
+    [
+      0,
+      222,
+      6
+    ],
+    [
+      0,
+      2,
+      115
+    ]
+  ],
+  "labels": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "per_class": [
+    {
+      "label": "Low",
+      "precision": 1.0,
+      "recall": 0.9412,
+      "f1_score": 0.9697,
+      "support": 255
+    },
+    {
+      "label": "Medium",
+      "precision": 0.9289,
+      "recall": 0.9737,
+      "f1_score": 0.9507,
+      "support": 228
+    },
+    {
+      "label": "High",
+      "precision": 0.9504,
+      "recall": 0.9829,
+      "f1_score": 0.9664,
+      "support": 117
+    }
+  ],
+  "feature_importance": {
+    "detected_violation_count": 0.237045,
+    "max_violation_confidence": 0.191114,
+    "toxicity_threat_prob": 0.114987,
+    "toxicity_severe_prob": 0.087803,
+    "toxicity_identity_hate_prob": 0.065266,
+    "disagreement_score": 0.064646,
+    "sensitive_prob": 0.040736,
+    "spam_prob": 0.034053,
+    "hate_speech_prob": 0.029517,
+    "report_count_log": 0.028845,
+    "toxicity_max_prob": 0.02861,
+    "toxicity_sublabel_count": 0.025574,
+    "violence_prob": 0.022605,
+    "offensive_language_prob": 0.017456,
+    "repeated_reporting_pattern": 0.007075,
+    "reporter_credibility": 0.004668
+  },
+  "classification_report_text": "              precision    recall  f1-score   support\n\n         Low     1.0000    0.9412    0.9697       255\n      Medium     0.9289    0.9737    0.9507       228\n        High     0.9504    0.9829    0.9664       117\n\n    accuracy                         0.9617       600\n   macro avg     0.9598    0.9659    0.9623       600\nweighted avg     0.9633    0.9617    0.9619       600\n"
+}
